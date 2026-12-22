@@ -1,0 +1,221 @@
+// Hassan's badge case. Each medal occupies a 32 by 32 tile.
+canvas 256, 32
+color INK = #252139
+color BRONZE = #A95A42
+color GOLD = #F39C37
+color RIM = #FFDA63
+color SHINE = #FFFADE
+color RED = #DC4551
+color ORANGE = #E87829
+color VIOLET = #9255BD
+color BLUE = #4282CA
+color TEAL = #1B9E98
+color GREEN = #65A744
+color ROSE = #CD4677
+color IRIS = #5353AC
+
+// Bevel the rim, then set the eight stones.
+loop i from 0 to 7
+  loop y from 0 to 26
+    loop x from 0 to 26
+      if x+y >= 8 then
+        if x+y <= 44 then
+          if x-y <= 18 then
+            if y-x <= 18 then
+              plot(i*32+3+x, 3+y, INK)
+            end
+          end
+        end
+      end
+    end
+  end
+  loop y from 0 to 22
+    loop x from 0 to 22
+      if x+y >= 7 then
+        if x+y <= 37 then
+          if x-y <= 15 then
+            if y-x <= 15 then
+              plot(i*32+5+x, 5+y, BRONZE)
+              if x+y < 29 then
+                plot(i*32+5+x, 5+y, GOLD)
+              end
+              if x+y < 21 then
+                plot(i*32+5+x, 5+y, RIM)
+              end
+              if x+y < 12 then
+                plot(i*32+5+x, 5+y, SHINE)
+              end
+            end
+          end
+        end
+      end
+    end
+  end
+end
+loop y from 0 to 18
+  loop x from 0 to 18
+    if x+y >= 5 then
+      if x+y <= 31 then
+        if x-y <= 13 then
+          if y-x <= 13 then
+            loop i from 0 to 7
+              plot(i*32+7+x, 7+y, INK)
+            end
+          end
+        end
+      end
+    end
+  end
+end
+loop y from 0 to 16
+  loop x from 0 to 16
+    if x+y >= 5 then
+      if x+y <= 27 then
+        if x-y <= 11 then
+          if y-x <= 11 then
+            plot(8+x, 8+y, RED)
+            plot(40+x, 8+y, BLUE)
+            plot(72+x, 8+y, ORANGE)
+            plot(104+x, 8+y, VIOLET)
+            plot(136+x, 8+y, TEAL)
+            plot(168+x, 8+y, GREEN)
+            plot(200+x, 8+y, IRIS)
+            plot(232+x, 8+y, ROSE)
+          end
+        end
+      end
+    end
+  end
+end
+
+// 1. Intelligence - three connected nodes
+brush node(cx, cy)
+  loop j from 0 to 3
+    loop k from 0 to 3
+      plot(cx+j, cy+k, SHINE)
+    end
+  end
+  plot(cx+1, cy+1, RED)
+  plot(cx+1, cy+2, RED)
+  plot(cx+2, cy+1, RED)
+  plot(cx+2, cy+2, RED)
+end
+loop i from 0 to 4
+  plot(12+i, 19-i*2, SHINE)
+  plot(20-i, 19-i*2, SHINE)
+  plot(12+i, 18-i*2, SHINE)
+  plot(20-i, 18-i*2, SHINE)
+  plot(14+i, 19, SHINE)
+end
+node(14, 10)
+node(10, 18)
+node(18, 18)
+
+// 2. Retrieval - open book
+loop i from 0 to 5
+  loop j from 0 to 7
+    plot(41+i, 12+j, SHINE)
+    plot(55-i, 12+j, SHINE)
+  end
+  plot(42+i, 21, SHINE)
+  plot(54-i, 21, SHINE)
+end
+loop j from 13 to 20
+  plot(47, j, SHINE)
+  plot(49, j, SHINE)
+end
+loop j from 14 to 18 step 2
+  loop i from 0 to 3
+    plot(42+i, j, BLUE)
+    plot(54-i, j, BLUE)
+  end
+end
+
+// 3. Agents - lightning
+loop j from 0 to 6
+  loop i from 0 to 4
+    plot(80+i-j, 10+j, SHINE)
+    plot(80-i+j, 22-j, SHINE)
+  end
+end
+loop i from 75 to 85
+  plot(i, 15, SHINE)
+  plot(i, 17, SHINE)
+end
+
+// 4. Systems - command prompt
+loop i from 0 to 4
+  loop j from 0 to 2
+    plot(106+i+j, 12+i, SHINE)
+    plot(106+i+j, 20-i, SHINE)
+  end
+  plot(114+i, 19, SHINE)
+  plot(114+i, 20, SHINE)
+end
+
+// 5. Cloud
+loop i from 138 to 150
+  loop j from 15 to 19
+    plot(i, j, SHINE)
+  end
+end
+loop i from 141 to 147
+  loop j from 12 to 14
+    plot(i, j, SHINE)
+  end
+end
+loop i from 143 to 145
+  plot(i, 11, SHINE)
+end
+loop j from 16 to 18
+  plot(137, j, SHINE)
+  plot(151, j, SHINE)
+end
+
+// 6. Engineering - paired angle brackets
+loop i from 0 to 4
+  loop j from 0 to 1
+    plot(169+i+j, 16-i, SHINE)
+    plot(169+i+j, 16+i, SHINE)
+    plot(183-i-j, 16-i, SHINE)
+    plot(183-i-j, 16+i, SHINE)
+  end
+end
+
+// 7. Data - stacked disks
+loop j from 11 to 19 step 4
+  loop i from 203 to 213
+    plot(i, j, SHINE)
+    plot(i, j+1, SHINE)
+  end
+  loop i from 204 to 212
+    plot(i, j+2, SHINE)
+  end
+end
+
+// 8. Game development - controller
+loop i from 234 to 246
+  loop j from 13 to 18
+    plot(i, j, SHINE)
+  end
+end
+loop j from 14 to 19
+  plot(233, j, SHINE)
+  plot(234, j, SHINE)
+  plot(246, j, SHINE)
+  plot(247, j, SHINE)
+end
+loop i from 0 to 3
+  plot(234+i, 19, SHINE)
+  plot(246-i, 19, SHINE)
+  plot(233+i, 20, SHINE)
+  plot(247-i, 20, SHINE)
+end
+loop i from 0 to 4
+  plot(235+i, 16, ROSE)
+  plot(237, 14+i, ROSE)
+end
+plot(242, 16, ROSE)
+plot(243, 16, ROSE)
+plot(244, 15, ROSE)
+plot(245, 15, ROSE)

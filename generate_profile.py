@@ -42,7 +42,7 @@ PROJECTS = [
     (
         "FAST-Transport",
         "https://github.com/hassanh5n/FAST-Transport",
-        "Transport management system for FAST NUCES",
+        "University transport management system",
     ),
     (
         "E-Stocks",
@@ -571,7 +571,7 @@ def build_svg(dark, stats, loc_total, loc_add, loc_del, uptime):
     y += info_lh * 1.05
     row("OS", "Windows, Linux", y); y += info_lh
     row("Uptime", uptime, y); y += info_lh
-    row("Host", "FAST NUCES Student", y); y += info_lh
+    row("Host", "CS Student", y); y += info_lh
     row("Kernel", "DevOps, Cloud, AI/ML, Systems", y); y += info_lh
     row("IDE", "VSCode, AntiGravity, Jupyter", y); y += info_lh * 1.35
 
