@@ -3,7 +3,7 @@
   <img width="100%" src="./assets/lab.gif" alt="Hi! I'm Hassan. AI Engineer. My trainer and a sprout wait outside the lab by a river.">
 </picture>
 
-CS senior at **FAST NUCES**, building full-stack and AI-powered systems across production deployments, with experience in Development, LLMs, Agents, Automations and Cloud
+I'm a CS senior at **FAST NUCES**, building full-stack and AI-powered systems across production deployments, with experience in Development, LLMs, Agents, Automations and Cloud
 
 <p align="center">
   <a href="#my-party">Party</a> &nbsp; · &nbsp;
