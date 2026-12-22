@@ -16,9 +16,9 @@ CS senior at **FAST NUCES**, building full-stack and AI-powered systems across p
 
 <table>
   <tr>
-    <th width="33%"><a href="https://github.com/hassanh5n/PakLaw-AI"><img src="./assets/lexowl.gif" width="100%" alt="Lexowl lifts off from a law book"><br>PakLaw AI</a></th>
-    <th width="33%"><a href="https://github.com/hassanh5n/Neuralese"><img src="./assets/synapsee.gif" width="100%" alt="Synapsee floats under a crescent moon"><br>Neuralese</a></th>
-    <th width="33%"><a href="https://github.com/hassanh5n/ExoHabitat"><img src="./assets/terravolt.gif" width="100%" alt="Terravolt explores a moon beneath a ringed planet"><br>ExoHabitat</a></th>
+    <th width="33%"><img src="./assets/lexowl.gif" width="100%" alt="Lexowl lifts off from a law book"><br><a href="https://github.com/hassanh5n/PakLaw-AI">PakLaw AI</a></th>
+    <th width="33%"><img src="./assets/synapsee.gif" width="100%" alt="Synapsee floats under a crescent moon"><br><a href="https://github.com/hassanh5n/Neuralese">Neuralese</a></th>
+    <th width="33%"><img src="./assets/terravolt.gif" width="100%" alt="Terravolt explores a moon beneath a ringed planet"><br><a href="https://github.com/hassanh5n/ExoHabitat">ExoHabitat</a></th>
   </tr>
   <tr>
     <td align="center">Search Pakistani law</td>
@@ -26,9 +26,9 @@ CS senior at **FAST NUCES**, building full-stack and AI-powered systems across p
     <td align="center">Explore space in 3D</td>
   </tr>
   <tr>
-    <th valign="top"><a href="https://github.com/hassanh5n/FAST-Transport"><img src="./assets/routoise.gif" width="100%" alt="Routoise carries a bus shell along a campus road"><br>Fleetcentric</a></th>
-    <th valign="top"><a href="https://github.com/hassanh5n/E-Stocks"><img src="./assets/bullion.gif" width="100%" alt="Bullion paws the ground by a moving stock chart"><br>E-Stocks</a></th>
-    <th valign="top"><a href="https://github.com/hassanh5n/MultiThreaded-File-Downloader"><img src="./assets/bytewing.gif" width="100%" alt="Bytewing gathers file chunks from parallel streams"><br>File Downloader</a></th>
+    <th valign="top"><img src="./assets/routoise.gif" width="100%" alt="Routoise carries a bus shell along a campus road"><br><a href="https://github.com/hassanh5n/FAST-Transport">Fleetcentric</a></th>
+    <th valign="top"><img src="./assets/bullion.gif" width="100%" alt="Bullion paws the ground by a moving stock chart"><br><a href="https://github.com/hassanh5n/E-Stocks">E-Stocks</a></th>
+    <th valign="top"><img src="./assets/bytewing.gif" width="100%" alt="Bytewing gathers file chunks from parallel streams"><br><a href="https://github.com/hassanh5n/MultiThreaded-File-Downloader">File Downloader</a></th>
   </tr>
   <tr>
     <td align="center">Track campus buses</td>
