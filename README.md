@@ -26,7 +26,7 @@ I'm a CS senior at **FAST NUCES**, building full-stack and AI-powered systems ac
     <td align="center">Explore space in 3D</td>
   </tr>
   <tr>
-    <th valign="top"><img src="./assets/routoise.gif" width="100%" alt="Routoise carries a bus shell along a campus road"><br><a href="https://github.com/hassanh5n/FAST-Transport">Fleetcentric</a></th>
+    <th valign="top"><img src="./assets/routoise.gif" width="100%" alt="Routoise carries a bus shell along a campus road"><br><a href="https://github.com/hassanh5n/FAST-Transport">Fleetcentric AI</a></th>
     <th valign="top"><img src="./assets/bullion.gif" width="100%" alt="Bullion paws the ground by a moving stock chart"><br><a href="https://github.com/hassanh5n/E-Stocks">E-Stocks</a></th>
     <th valign="top"><img src="./assets/bytewing.gif" width="100%" alt="Bytewing gathers file chunks from parallel streams"><br><a href="https://github.com/hassanh5n/MultiThreaded-File-Downloader">File Downloader</a></th>
   </tr>
