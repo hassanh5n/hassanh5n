@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-night.gif">
-  <img width="100%" src="./assets/lab.gif" alt="Hi! I'm Hassan. AI Engineer. My trainer and a sprout wait outside the lab by a river.">
+  <img width="100%" src="./assets/lab.gif" alt="Hi! I'm Hassan. an AI Engineer. My trainer and a sprout wait outside the lab by a river.">
 </picture>
 
 I'm a CS senior at **FAST NUCES**, building full-stack and AI-powered systems across production deployments, with experience in Development, LLMs, Agents, Automations and Cloud
