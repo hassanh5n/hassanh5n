@@ -1,4 +1,4 @@
-// Hassan's badge case. Each medal occupies a 32 by 32 tile.
+//Each medal occupies a 32 by 32 tile.
 canvas 256, 32
 color INK = #252139
 color BRONZE = #A95A42
