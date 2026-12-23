@@ -31,7 +31,7 @@ I'm a CS senior at **FAST NUCES**, building full-stack and AI-powered systems ac
     <th valign="top"><img src="./assets/bytewing.gif" width="100%" alt="Bytewing gathers file chunks from parallel streams"><br><a href="https://github.com/hassanh5n/MultiThreaded-File-Downloader">File Downloader</a></th>
   </tr>
   <tr>
-    <td align="center">Track campus buses</td>
+    <td align="center">Transport Management System</td>
     <td align="center">Simulate trades</td>
     <td align="center">Download in parallel</td>
   </tr>
