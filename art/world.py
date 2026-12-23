@@ -284,7 +284,7 @@ def world(f, night):
             stamp(x,y,'KKKKK KbbbK KbWbK KbbbK KKKKK')
     letters(84, 122, "Hi! I'm Hassan.", 'w', 2, True)
     letters(83, 121, "Hi! I'm Hassan.", 'K', 2, True)
-    letters(83, 145, "AI Engineer", 'B' if not night else 'H', 2, True)
+    letters(83, 145, "An AI Engineer", 'B' if not night else 'H', 2, True)
     stamp(294,157+(f//4)%2*2,'RRRRRRRRR .rrrrrrr. ..rrrrr.. ...rrr... ....R....')
 
 
